@@ -9,7 +9,7 @@
   const sections=[...doc.querySelectorAll(':scope > .section')];
   const textOf=el=>(el?.textContent||'').replace(/\\s+/g,' ').trim();
   const rowValue=(section,term)=>{
-   const rows=[...section.querySelectorAll('.row')];
+   if(!section||!section.querySelectorAll)return '';const rows=[...section.querySelectorAll('.row')];
    const row=rows.find(x=>textOf(x.querySelector('.k')).toLowerCase().includes(term.toLowerCase()));
    return row?textOf(row.lastElementChild):'';
   };
