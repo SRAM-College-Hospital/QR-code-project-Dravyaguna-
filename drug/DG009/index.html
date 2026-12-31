@@ -150,6 +150,12 @@
       modal.hidden=true; modal.setAttribute('hidden','');
       modal.style.display='none'; document.body.style.overflow='';
     }
+    // Expose the opener globally for inline handlers and use delegated clicks as a fallback.
+    window.openDetail=function(key,trigger){open(key,trigger);};
+    document.addEventListener('click',function(event){
+      const button=event.target.closest && event.target.closest('.topic-card[data-topic]');
+      if(button){event.preventDefault();open(button.getAttribute('data-topic'),button);}
+    },true);
     document.querySelectorAll('.topic-card[data-topic]').forEach(button=>{
       button.type='button';
       button.addEventListener('click',function(event){
