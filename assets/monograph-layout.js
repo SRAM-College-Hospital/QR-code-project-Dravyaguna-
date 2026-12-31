@@ -25,7 +25,7 @@
   const galleryImgs=gallerySection?[...gallerySection.querySelectorAll('.gallery img')]:[];
   const allImgs=[...heroImgs,...galleryImgs].filter((im,i,arr)=>arr.findIndex(x=>x.src===im.src)===i);
   const imageUrl=heroImgs[0]?.getAttribute('src')||'';
-  const galleryLabels=galleryImgs.map(im=>({src:im.getAttribute('src'),alt:im.alt||'Plant detail',caption:im.nextElementSibling?.textContent?.trim()||im.alt||'Plant detail'}));
+  const galleryLabels=allImgs.map(im=>({src:im.getAttribute('src'),alt:im.alt||'Plant detail',caption:im.nextElementSibling?.textContent?.trim()||im.alt||'Plant detail'}));
   const propSection=findSection(['dravyaguna propert','ayurvedic properties']);
   const propRows=propSection?[...propSection.querySelectorAll('.row')]:[];
   const props=propRows.slice(0,4).map(row=>({label:textOf(row.querySelector('.k')),value:textOf(row.lastElementChild)}));
