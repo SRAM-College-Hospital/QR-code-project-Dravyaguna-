@@ -28,16 +28,28 @@
     galleryWrap.appendChild(galleryHeading);
     if(gallery){gallery.classList.add('premium-gallery-content');galleryWrap.appendChild(gallery)}
     else {const g=document.createElement('div');g.className='premium-gallery-content';[...hero.querySelectorAll('img')].forEach((im,i)=>{const f=document.createElement('figure');f.className='photo';f.append(im.cloneNode(true));const c=document.createElement('figcaption');c.textContent=im.alt||'Plant detail';f.append(c);g.append(f)});galleryWrap.append(g)}
-    const main=document.createElement('div');main.className='premium-topic-grid';
-    const sectionList=sections.filter(s=>s!==gallery);
-    const icons=['◒','♧','♟','♙','✿','▣','◉','▧','▥','✧','❖','❀'];
-    sectionList.forEach((section,i)=>{
-      const heading=section.querySelector('.st');
-      const label=(heading?.textContent||'Plant information').trim();
-      const button=document.createElement('button');button.type='button';button.className='premium-topic-card';button.setAttribute('aria-haspopup','dialog');
-      const preview=(section.textContent||'').replace(label,'').replace(/\\s+/g,' ').trim().slice(0,105);
-      button.innerHTML='<span>'+icons[i%icons.length]+'</span><strong>'+label+'</strong><small>'+preview+(preview.length>=105?'…':'')+'</small>';
-      button.addEventListener('click',()=>openSection(section,label,button));
+    const main=document.createElement('section');main.className='premium-topic-grid';main.setAttribute('aria-label','Plant monograph topics');
+    const topics=[
+      {key:'overview',icon:'◒',label:'Overview',sub:'Identity, habitat and classical profile',match:/identity|taxonomy|names|morphology|identification|variet|distribution|habitat/i},
+      {key:'phyto',icon:'♧',label:'Phytoconstituents',sub:'Recorded constituents and plant chemistry',match:/phytoconstituent|chemical|constituent|phytochemical/i},
+      {key:'uses',icon:'♟',label:'Therapeutic Uses',sub:'Traditional therapeutic applications',match:/dravyaguna propert|karma|therapeutic use|action/i},
+      {key:'dose',icon:'♙',label:'Dose & Administration',sub:'Historical dosage units from the source',match:/part used|dose|administration/i},
+      {key:'formulations',icon:'♧',label:'Formulations',sub:'Classical preparations listed in the monograph',match:/preparation|formulation|yoga/i},
+      {key:'references',icon:'▣',label:'Classical References',sub:'Ayurvedic textual references',match:/classical reference|references/i}
+    ];
+    const assigned=new Set();
+    function sectionMarkup(list){return list.map(section=>{assigned.add(section);return '<section class="premium-popup-section">'+section.innerHTML+'</section>'}).join('')}
+    const popupContent={};
+    topics.forEach(topic=>{
+      const matched=sections.filter(section=>topic.match.test((section.querySelector('.st')?.textContent||'').trim()));
+      popupContent[topic.key]=sectionMarkup(matched);
+    });
+    const remaining=sections.filter(section=>!assigned.has(section));
+    if(remaining.length)popupContent.overview+=sectionMarkup(remaining);
+    topics.forEach(topic=>{
+      const button=document.createElement('button');button.type='button';button.className='premium-topic-card';button.dataset.topic=topic.key;button.setAttribute('aria-haspopup','dialog');
+      button.innerHTML='<span>'+topic.icon+'</span><strong>'+topic.label+'</strong><small>'+topic.sub+'</small>';
+      button.addEventListener('click',()=>openTopic(topic,button));
       main.appendChild(button);
     });
     if(refs){refs.classList.add('premium-references');main.appendChild(refs)}
@@ -51,7 +63,7 @@
     const modalBody=modal.querySelector('.premium-detail-body'),close=modal.querySelector('.premium-detail-close');
     let lastTrigger=null;
     function closeModal(){modal.hidden=true;document.body.style.overflow='';if(lastTrigger)lastTrigger.focus()}
-    function openSection(section,label,trigger){lastTrigger=trigger;modalBody.innerHTML='<h2>'+label+'</h2>'+section.innerHTML;modal.hidden=false;document.body.style.overflow='hidden';modalBody.scrollTop=0;close.focus()}
+    function openTopic(topic,trigger){lastTrigger=trigger;modalBody.innerHTML='<h2>'+topic.label+'</h2>'+(popupContent[topic.key]||'<p>No additional details are available in this monograph section.</p>');modal.hidden=false;document.body.style.overflow='hidden';modalBody.scrollTop=0;close.focus()}
     close.addEventListener('click',closeModal);
     modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
     document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeModal()});
