@@ -28,3 +28,14 @@ body{margin:0!important;background:#e9eadf!important;color:var(--ink)!important;
 .premium-detail-body .row{grid-template-columns:145px minmax(0,1fr);font-size:15px;line-height:1.55}
 .premium-detail-body .card{background:#eef4e5;border:1px solid #d8e4ce;border-radius:10px;padding:12px}
 @media(max-width:760px){.premium-detail-modal{padding:8px}.premium-detail-card{width:calc(100vw - 16px);max-height:calc(100vh - 16px)}.premium-detail-body{padding:22px 17px 26px}.premium-detail-body h2{font-size:23px}.premium-detail-body .row{grid-template-columns:1fr;gap:3px}}
+
+/* DG001-style interactive topic cards for DG002–DG007 */
+.premium-topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:16px 15px 20px;background:var(--cream,#fbf7eb)}
+.premium-topic-card{min-height:112px;border:1px solid #c9d5bd;border-radius:14px;background:#f9f7ed;box-shadow:0 2px 5px #d7d1bf66;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:14px 12px;color:#092c24;text-align:center;cursor:pointer;font-family:Georgia,'Times New Roman',serif;transition:transform .12s ease,box-shadow .12s ease,background .12s ease}
+.premium-topic-card span{font-size:28px;line-height:1;color:#267443}
+.premium-topic-card strong{font-size:17px;line-height:1.2}
+.premium-topic-card small{font-size:12px;line-height:1.35;color:#52645d;max-width:260px}
+.premium-topic-card:hover,.premium-topic-card:focus{outline:2px solid #ddc95e;outline-offset:-2px;background:#fffdf7;box-shadow:0 4px 10px #cfc8b766;transform:translateY(-1px)}
+.premium-references{grid-column:1/-1;padding:16px 20px!important;margin:4px 0 0!important}
+@media(max-width:800px){.premium-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}.premium-topic-card{min-height:98px;padding:12px 8px}.premium-topic-card strong{font-size:15px}.premium-topic-card small{font-size:11px}}
+@media(max-width:480px){.premium-topic-grid{grid-template-columns:1fr;gap:9px}.premium-topic-card{min-height:76px;display:grid;grid-template-columns:38px 1fr;grid-template-rows:auto auto;column-gap:6px;text-align:left;padding:10px 12px}.premium-topic-card span{grid-row:1/span 2;text-align:center}.premium-topic-card strong{font-size:16px}.premium-topic-card small{font-size:11px;max-width:none}}
