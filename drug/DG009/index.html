@@ -119,12 +119,12 @@
   </article>
 </section>
 <section class="main topic-grid" aria-label="Ashwagandha topics">
-  <button class="topic-card" data-topic="overview"><span>◒</span><strong>Overview</strong><small>Identity, morphology and Ayurvedic profile</small></button>
-  <button class="topic-card" data-topic="phyto"><span>♧</span><strong>Phytoconstituents</strong><small>Root chemistry and reported constituents</small></button>
-  <button class="topic-card" data-topic="uses"><span>♟</span><strong>Therapeutic Uses</strong><small>Traditional indications and evidence context</small></button>
-  <button class="topic-card" data-topic="dose"><span>♙</span><strong>Dose &amp; Administration</strong><small>Part used, preparations and dose cautions</small></button>
-  <button class="topic-card" data-topic="formulations"><span>♧</span><strong>Formulations</strong><small>Preparations containing Ashwagandha</small></button>
-  <button class="topic-card" data-topic="references"><span>▣</span><strong>Classical References</strong><small>Ayurvedic textual references</small></button>
+  <button type="button" class="topic-card" data-topic="overview" onclick="openDetail('overview',this)"><span>◒</span><strong>Overview</strong><small>Identity, morphology and Ayurvedic profile</small></button>
+  <button type="button" class="topic-card" data-topic="phyto" onclick="openDetail('phyto',this)"><span>♧</span><strong>Phytoconstituents</strong><small>Root chemistry and reported constituents</small></button>
+  <button type="button" class="topic-card" data-topic="uses" onclick="openDetail('uses',this)"><span>♟</span><strong>Therapeutic Uses</strong><small>Traditional indications and evidence context</small></button>
+  <button type="button" class="topic-card" data-topic="dose" onclick="openDetail('dose',this)"><span>♙</span><strong>Dose &amp; Administration</strong><small>Part used, preparations and dose cautions</small></button>
+  <button type="button" class="topic-card" data-topic="formulations" onclick="openDetail('formulations',this)"><span>♧</span><strong>Formulations</strong><small>Preparations containing Ashwagandha</small></button>
+  <button type="button" class="topic-card" data-topic="references" onclick="openDetail('references',this)"><span>▣</span><strong>Classical References</strong><small>Ayurvedic textual references</small></button>
 </section>
 <footer class="footer"><p><b>🌳 &nbsp;Dravyaguna Digital Botanical Garden</b><br>SRAM College &amp; Hospital<br>Karnataka, India</p><p class="foot-motto">Knowledge from Nature<br>for a Healthier Humanity</p><p class="preserve">“Let us preserve<br>the plants that preserve us.”</p></footer>
 </main>
@@ -144,7 +144,7 @@ references:{title:'Classical References',html:`<ul><li><b>Charaka Samhita:</b> A
 const modal=document.getElementById('detail-modal'),modalBody=document.getElementById('modal-body'),closeButton=modal.querySelector('.close');let lastTrigger=null;
 function openDetail(key,button){const item=details[key];if(!item)return;lastTrigger=button;modalBody.innerHTML='<h2 id="modal-title">'+item.title+'</h2>'+item.html;modal.hidden=false;document.body.style.overflow='hidden';closeButton.focus()}
 function closeDetail(){modal.hidden=true;document.body.style.overflow='';if(lastTrigger)lastTrigger.focus()}
-document.querySelectorAll('[data-topic]').forEach(button=>button.addEventListener('click',()=>openDetail(button.dataset.topic,button)));
+document.querySelectorAll('[data-topic]').forEach(button=>{button.addEventListener('click',event=>{event.preventDefault();openDetail(button.dataset.topic,button)})});
 closeButton.addEventListener('click',closeDetail);
 modal.addEventListener('click',event=>{if(event.target===modal)closeDetail()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!modal.hidden)closeDetail()});
