@@ -28,19 +28,19 @@
     galleryWrap.appendChild(galleryHeading);
     if(gallery){gallery.classList.add('premium-gallery-content');galleryWrap.appendChild(gallery)}
     else {const g=document.createElement('div');g.className='premium-gallery-content';[...hero.querySelectorAll('img')].forEach((im,i)=>{const f=document.createElement('figure');f.className='photo';f.append(im.cloneNode(true));const c=document.createElement('figcaption');c.textContent=im.alt||'Plant detail';f.append(c);g.append(f)});galleryWrap.append(g)}
-    const main=document.createElement('div');main.className='premium-main';
-    const side=document.createElement('nav');side.className='premium-sidebar';side.setAttribute('aria-label','Monograph sections');
-    const content=document.createElement('div');content.className='premium-content';
-    sections.filter(s=>s!==gallery).forEach((section,i)=>{
+    const main=document.createElement('div');main.className='premium-topic-grid';
+    const sectionList=sections.filter(s=>s!==gallery);
+    const icons=['◒','♧','♟','♙','✿','▣','◉','▧','▥','✧','❖','❀'];
+    sectionList.forEach((section,i)=>{
       const heading=section.querySelector('.st');
       const label=(heading?.textContent||'Plant information').trim();
-      const id='section-'+(i+1);section.id=id;section.classList.add('premium-section');
-      const button=document.createElement('button');button.type='button';button.textContent=label;button.className='premium-nav-link';button.setAttribute('aria-haspopup','dialog');
+      const button=document.createElement('button');button.type='button';button.className='premium-topic-card';button.setAttribute('aria-haspopup','dialog');
+      const preview=(section.textContent||'').replace(label,'').replace(/\\s+/g,' ').trim().slice(0,105);
+      button.innerHTML='<span>'+icons[i%icons.length]+'</span><strong>'+label+'</strong><small>'+preview+(preview.length>=105?'…':'')+'</small>';
       button.addEventListener('click',()=>openSection(section,label,button));
-      side.appendChild(button);content.appendChild(section);
+      main.appendChild(button);
     });
-    if(refs)content.appendChild(refs);
-    main.append(side,content);
+    if(refs){refs.classList.add('premium-references');main.appendChild(refs)}
     const footer=document.createElement('footer');footer.className='garden-footer';
     footer.innerHTML='<div><strong>❧ &nbsp; Dravyaguna Digital Botanical Garden</strong><br>SRAM College & Hospital · Karnataka, India</div><div class="garden-footer-motto">Knowledge from Nature<br>for a Healthier Humanity</div><div class="garden-footer-preserve">“Let us preserve the plants<br>that preserve us.”</div>';
     doc.replaceChildren(header,heroWrap,galleryWrap,main,footer);
