@@ -1,0 +1,52 @@
+/* Dravyaguna Digital Botanical Garden — premium monograph system
+   Shared visual layer for DG002–DG007. DG001 remains the visual reference.
+*/
+:root{--m:#073d30;--t:#1f7047;--c:#f7f3e7;--p:#fffdf7;--g:#c7a84b;--i:#18342b;--line:#d9dfcc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0!important;background:#e9eadf!important;color:var(--i)!important;font-family:Georgia,"Times New Roman",serif!important}
+.doc{max-width:1080px!important;margin:0 auto!important;min-height:100vh;background:#fbf7eb!important;box-shadow:0 8px 36px #18342b18}
+.doc:before{content:"❧  Dravyaguna Digital Botanical Garden     SRAM College & Hospital     |     Ancient Wisdom for a Healthier Tomorrow     |     Plants • People • Planet";display:flex;align-items:center;min-height:88px;padding:14px 28px;background:linear-gradient(110deg,#064331,#003528 60%,#07513d);border-bottom:3px solid #d9c66d;color:#fff4c5;font:600 clamp(13px,1.5vw,19px) Georgia,serif;letter-spacing:.01em;line-height:1.35}
+.nav{padding:11px 24px!important;background:#e9efdf!important;border-bottom:1px solid #d3ddc7!important;color:#1e6041!important;font-size:13px!important}
+.nav a{color:#17633e!important}
+.hero{height:300px!important;min-height:300px!important;gap:4px;background:#e6eadb}
+.hero img{min-width:0;object-fit:cover!important}
+.title{padding:25px 30px!important;background:#fffdf7!important;border-bottom:2px solid #d7c783!important}
+.ey{color:#47735a!important;font-size:11px!important;letter-spacing:.13em!important}
+.ey b{color:#1c7047!important;background:#e0edce;padding:6px 12px;border-radius:9px}
+h1{color:#073d30!important;font:700 clamp(30px,4vw,45px) Georgia,serif!important;margin:10px 0 5px!important}
+.authority{font-size:15px!important;color:#526b59!important}
+.names{gap:10px!important;margin-top:17px!important}
+.name,.name:nth-child(n){background:#f1f5e9!important;border:1px solid #dce4d2!important;border-radius:12px!important;padding:12px!important}
+.name small,.name:nth-child(n) small{color:#35734b!important;font-size:10px!important;letter-spacing:.06em}
+.name strong,.name:nth-child(n) strong{color:#173c2d!important;font-size:15px!important}
+.section{padding:22px 30px!important;border-bottom:1px solid #dce2d2!important;background:#fffdf7!important}
+.st{font:700 18px Georgia,serif!important;text-transform:none!important;letter-spacing:0!important;color:#0b5039!important;margin-bottom:15px!important;padding-bottom:9px;border-bottom:1px solid #e3e8dc}
+.data{gap:11px!important}
+.card{background:#eef4e5!important;border:1px solid #d8e4ce!important;border-radius:12px!important;padding:13px!important}
+.card small{color:#34744a!important;font-size:10px!important;letter-spacing:.05em}
+.card b{color:#183c2e!important;font-size:15px!important;line-height:1.4}
+.row{grid-template-columns:145px 1fr!important;gap:15px!important;padding:11px 0!important;border-bottom:1px solid #edf0e7!important;font-size:15px!important;line-height:1.58!important}
+.k{font:700 11px Georgia,serif!important;color:#39764b!important;letter-spacing:.02em}
+.note{background:#edf3df!important;border-left:4px solid #bca24e!important;border-radius:9px!important;padding:14px 16px!important;font-size:14px!important;line-height:1.6!important;color:#314d38!important}
+.gallery{gap:12px!important}
+.photo{border:1px solid #d7e0d0!important;border-radius:12px!important;box-shadow:0 2px 8px #203d2610;background:#fff!important}
+.photo img{aspect-ratio:4/3!important}
+.photo figcaption{padding:10px!important;font-size:12px!important;color:#235b3d!important}
+.refs{padding:22px 30px!important;background:#f6f2e6;color:#52634e!important;font:12px/1.7 Georgia,serif!important}
+.footer{background:linear-gradient(100deg,#064331,#003528)!important;border-top:3px solid #d9c66d;color:#fff1c3!important;padding:20px 30px!important;font:13px/1.5 Georgia,serif!important}
+@media(max-width:700px){
+ .doc:before{min-height:72px;padding:12px 16px;font-size:13px}
+ .hero{height:220px!important;min-height:220px!important}
+ .title,.section{padding:19px 18px!important}
+ .names,.data{grid-template-columns:1fr 1fr!important}
+ .row{grid-template-columns:105px 1fr!important;gap:10px!important;font-size:14px!important}
+ .gallery{grid-template-columns:1fr 1fr!important}
+ .footer{padding:18px!important}
+}
+@media(max-width:420px){
+ .hero{height:190px!important;min-height:190px!important}
+ .names,.data{grid-template-columns:1fr!important}
+ .row{grid-template-columns:1fr!important;gap:3px!important}
+ .gallery{grid-template-columns:1fr 1fr!important}
+}
