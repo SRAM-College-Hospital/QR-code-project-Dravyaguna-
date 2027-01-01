@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003d2e">
+<title>Kumari | Dravyaguna Digital Botanical Garden</title>
+<style>
+:root{--deep:#003d2e;--deep2:#07513d;--leaf:#2c7b3f;--cream:#fbf7eb;--paper:#fffdf7;--gold:#e4d77a;--line:#d7dec5;--ink:#102d27}
+*{box-sizing:border-box}body{margin:0;background:#ececdf;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.page{max-width:1080px;min-height:100vh;margin:auto;background:var(--cream);overflow:hidden}
+.header{height:92px;background:linear-gradient(110deg,#004633,#013c2f 58%,#00513d);border-bottom:3px solid var(--gold);display:flex;align-items:center;padding:8px 28px;color:#fff9c9}
+.identity{display:flex;align-items:center;gap:14px}.mark{width:65px;height:65px;position:relative;flex:0 0 65px}
+.mark span{position:absolute;bottom:4px;width:24px;height:48px;background:linear-gradient(130deg,#e7d66c,#6a9a31);border-radius:100% 0 100% 0;transform-origin:bottom}
+.mark span:nth-child(1){left:21px}.mark span:nth-child(2){left:10px;transform:rotate(-41deg)}.mark span:nth-child(3){left:34px;transform:rotate(40deg)}
+.mark:after{content:'';position:absolute;bottom:1px;left:4px;width:57px;height:10px;border-radius:50%;background:#4f8f2d}
+.identity h1{margin:0;font-size:21px;line-height:1.02}.identity p{margin:5px 0 0;font-size:13px}.identity small{color:#d4dc78;font-size:12px}
+.hero{display:grid;grid-template-columns:48.5% 51.5%;min-height:470px}
+.hero-image{position:relative;background:url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Aloe_vera%2C_succulent_leaf_rosette_with_a_yellow_flower_raceme_%28SaatPilot%29.jpg') center/cover}
+.hero-image:after{content:'“Kumārī — the succulent leaf of Ayurveda”';position:absolute;left:26px;right:20px;bottom:20px;color:#fff;font:italic 22px/1.2 Georgia,serif;text-shadow:0 2px 4px #002b20}
+.id{position:absolute;right:16px;bottom:14px;padding:7px 15px;border-radius:12px;background:#dbe8b4;font-weight:bold;font-size:20px}
+.plant-info{position:relative;padding:24px 27px 20px;background:radial-gradient(#eee8d5 1px,transparent 1px) 0 0/5px 5px,var(--paper)}
+.plant-info h2{margin:0;color:#003d2e;font-size:47px;line-height:1}.sanskrit{margin:7px 0 10px;font-size:34px;font-weight:bold}
+.common{margin:0;font-size:20px}.botanical{margin:12px 0 17px;font-size:24px}
+.medallion{position:absolute;right:18px;top:17px;width:82px;height:82px;border-radius:48%;display:grid;place-content:center;text-align:center;background:#36791e;color:white;font-size:14px;line-height:1.05}
+.medallion:before{content:'✿';display:block;font-size:27px}
+.facts3,.properties{display:grid;gap:9px}.facts3{grid-template-columns:repeat(3,1fr)}.properties{grid-template-columns:repeat(4,1fr);margin-top:10px}
+.fact,.property{background:#fffdf9;border:1px solid #e4ddcd;border-radius:12px;box-shadow:0 1px 2px #d7d1bf55;padding:10px 7px;text-align:center;min-height:64px;font-size:13px}
+.fact b,.property b{display:block;font-size:14px}.property .badge{display:block;margin:auto auto 3px;width:27px;height:27px;border-radius:50%;padding-top:5px;color:#fff;background:#ad642e}
+.property:nth-child(2) .badge{background:#d6b759}.property:nth-child(3) .badge{background:#21a5d7}.property:nth-child(4) .badge{background:#a86d2c}
+.intro{margin-top:12px;padding:11px 13px;background:#e4f0cb;border:1px solid #d3e5b4;border-radius:12px;font-size:16px;line-height:1.35}
+.gallery{margin:8px;padding-bottom:12px;background:#f4f0e2;border-radius:0 0 12px 12px}
+.gallery-head{min-height:51px;border-radius:10px;background:linear-gradient(100deg,#0b503d,#00372b);color:#fff9c8;display:flex;align-items:center;justify-content:space-between;padding:8px 20px}
+.gallery-head h2{margin:0;font-size:24px}.gallery-head h2:before{content:'✽';margin-right:13px;color:#e3d783}
+.gallery-head p{margin:0;font:italic 17px Georgia,serif}.pictures{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:11px 10px 0}
+.pictures figure{margin:0;text-align:center;font-size:14px}.pictures img{width:100%;height:180px;border-radius:9px;display:block;object-fit:cover;border:1px solid #d6d1be}
+.pictures figcaption{padding-top:5px}.gallery-note{margin:12px 10px 0;padding:10px 12px;background:#e7efdc;border:1px solid #d5e2c7;border-radius:8px;font-size:12px;line-height:1.45;color:#395641}
+.overview-restored{padding:0 15px 14px;background:var(--cream)}
+.overview{padding-top:8px;position:relative}.overview h2{margin:0 0 11px;color:#073d31;font-size:28px}.overview h2:before{content:'◒';color:#267443;margin-right:16px}
+.overview>p{margin:0;max-width:760px;font-size:17px;line-height:1.45}
+.lists{display:grid;grid-template-columns:1.1fr .9fr;gap:11px;margin-top:17px}
+.box{border:1px solid #d5dbc8;border-radius:10px;overflow:hidden}.box h3{margin:0;padding:8px 13px;font-size:16px}
+.high h3{background:#dcebcf}.quick h3{background:#f5d7d3}.box ul{margin:8px 0;padding:0 15px 8px 40px;font-size:14px;line-height:1.45}.box li{margin:7px 0}.high li::marker{color:#208144}
+.quick dl{margin:8px 12px 12px;display:grid;grid-template-columns:135px 1fr;gap:5px;font-size:13px}
+.quick dt:before{content:'✧';color:#a44a42;margin-right:8px}.quick dd{margin:0}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding:14px 15px 19px;background:var(--cream)}
+.topic-card{min-height:100px;border:1px solid #c9d5bd;border-radius:14px;background:#f9f7ed;box-shadow:0 2px 5px #d7d1bf66;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px;color:#092c24;text-align:center;cursor:pointer;font-family:Georgia,serif}
+.topic-card span{font-size:25px;color:#267443}.topic-card strong{font-size:16px}.topic-card small{font-size:11px;color:#52645d;line-height:1.25}
+.topic-card:hover,.topic-card:focus{outline:2px solid #ddc95e;outline-offset:-2px;background:#fffdf7}
+.footer{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:78px;padding:10px 18px;background:linear-gradient(100deg,#034833,#003023);border-top:3px solid #e7d873;color:#fff5c8}
+.footer p{margin:0;font-size:12px;line-height:1.25}.footer b{font-size:14px}.foot-motto{text-align:center;font:italic 14px/1.2 Georgia,serif}.preserve{text-align:right;font:italic 14px/1.2 Georgia,serif}
+.modal[hidden]{display:none}.modal{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:12px;background:#002d23bb}
+.modal-card{position:relative;width:min(720px,calc(100vw - 24px));max-height:88vh;overflow:auto;padding:27px;background:#fffdf7;border:4px solid #e4d77a;border-radius:14px;box-shadow:0 18px 60px #001f1888}
+.modal-card h2{margin:0 45px 14px 0;color:#063e30;font-size:27px}.modal-card h3{color:#1d7240}
+.modal-card p,.modal-card li{font-size:15px;line-height:1.5}.modal-card .note{padding:12px;background:#fff2df;border-left:4px solid #b77b28;border-radius:6px}
+.close{position:absolute;right:10px;top:9px;width:35px;height:35px;border:0;border-radius:50%;background:#07503c;color:#fff;cursor:pointer;font-size:24px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-image{min-height:310px}.plant-info{padding:22px 18px}.plant-info h2{font-size:40px}.pictures{grid-template-columns:repeat(2,1fr)}.overview-restored{padding:0 12px 12px}.lists{grid-template-columns:1fr}.footer{grid-template-columns:1fr;gap:8px}.foot-motto,.preserve{text-align:left}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.header{height:76px;padding:7px 13px}.identity{gap:8px}.mark{width:48px;height:48px;flex-basis:48px;transform:scale(.65);transform-origin:center}.identity h1{font-size:16px}.identity p{font-size:10px}.identity small{font-size:9px}.hero-image{min-height:265px}.hero-image:after{font-size:18px;left:15px;right:15px}.plant-info{padding:18px 13px}.plant-info h2{font-size:32px;padding-right:65px}.sanskrit{font-size:27px}.common{font-size:16px}.botanical{font-size:19px}.medallion{width:62px;height:62px;right:9px;top:10px;font-size:11px}.medallion:before{font-size:20px}.facts3,.properties{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fact,.property{font-size:12px;min-height:58px}.fact b,.property b{font-size:13px}.intro{font-size:14px}.gallery-head p{display:none}.pictures{grid-template-columns:1fr 1fr}.pictures img{height:130px}.overview-restored{padding:0 9px 10px}.overview h2{font-size:24px}.overview>p{font-size:15px}.quick dl{grid-template-columns:115px 1fr;font-size:12px}.topic-grid{grid-template-columns:1fr;gap:8px;padding:10px}.topic-card{min-height:72px;display:grid;grid-template-columns:35px 1fr;grid-template-rows:auto auto;text-align:left;padding:9px 12px}.topic-card span{grid-row:1 / span 2;text-align:center}.topic-card strong{font-size:15px}.topic-card small{font-size:11px}.modal{padding:8px}.modal-card{max-height:calc(100dvh - 16px);padding:21px 16px}.modal-card h2{font-size:23px}.modal-card p,.modal-card li{font-size:14px}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="header"><div class="identity"><div class="mark" aria-hidden="true"><span></span><span></span><span></span></div><div><h1>Dravyaguna Digital Botanical Garden</h1><p>SRAM College &amp; Hospital · Karnataka</p><small>Knowledge from Nature for a Healthier Humanity</small></div></div></header>
+<section class="hero">
+<div class="hero-image"><div class="id">DG019</div></div>
+<div class="plant-info">
+<div class="medallion">Medicinal<br>Succulent Herb</div>
+<h2>Kumari</h2><div class="sanskrit">कुमारी</div>
+<p class="common">Aloe &nbsp;|&nbsp; Ghritakumari</p>
+<p class="botanical"><em>Aloe vera</em> (L.) Burm.f.</p>
+<div class="facts3">
+<div class="fact"><b>Family</b>Asphodelaceae</div><div class="fact"><b>Useful Part</b>Leaf (Patra) — gel and latex are distinct fractions</div><div class="fact"><b>Plant Type</b>Perennial succulent herb</div>
+</div>
+<div class="properties">
+<div class="property"><span class="badge">✦</span><b>Rasa</b>Tikta, Madhura</div><div class="property"><span class="badge">✦</span><b>Guna</b>Guru, Snigdha</div><div class="property"><span class="badge">◊</span><b>Virya</b>Sheeta</div><div class="property"><span class="badge">♧</span><b>Vipaka</b>Katu</div>
+</div>
+<div class="intro">Kumari is a succulent Ayurvedic plant. The fleshy leaf yields clear inner-leaf gel and yellow latex beneath the rind; these are chemically and pharmacologically distinct and must not be confused.</div>
+</div></section>
+<section class="gallery"><div class="gallery-head"><h2>Plant Gallery</h2><p>Field characters for botanical identification</p></div>
+<div class="pictures">
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Aloe_vera%2C_succulent_leaf_rosette_with_a_yellow_flower_raceme_%28SaatPilot%29.jpg" alt="Aloe vera rosette with yellow flower raceme"><figcaption>Succulent leaf — source of gel and latex</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Starr_070302-4992_Aloe_vera.jpg" alt="Aloe vera plant showing leaf rosette and inflorescence"><figcaption>Leaves and flowering raceme</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Aloe_vera%2C_01.jpg" alt="Aloe vera leaves and flowers"><figcaption>Leaf morphology and inflorescence</figcaption></figure>
+</div>
+<div class="gallery-note"><b>Garden documentation:</b> Image credits: Steffen Bauer / SaatPilot (CC BY 4.0); Forest & Kim Starr (CC BY 3.0); Tanvir Rahat (CC BY-SA 4.0), via Wikimedia Commons. Gel and latex are different leaf fractions; do not use whole-leaf or latex images to represent purified inner-leaf gel.</div>
+</section>
+<section class="overview-restored" aria-label="Kumari overview"><article class="overview">
+<h2>Overview</h2>
+<p>Kumari (<em>Aloe vera</em> (L.) Burm.f.; also widely cited in older medicinal literature as <em>Aloe barbadensis</em> Mill.) is a perennial succulent herb of the family Asphodelaceae. It usually has a very short stem and forms basal rosettes of thick, fleshy, lanceolate leaves with small marginal teeth. Mature plants produce an erect, branched inflorescence bearing yellow tubular flowers. The leaf contains clear inner gel and a yellow latex layer beneath the rind. These fractions have different chemical compositions and uses.</p>
+<div class="lists">
+<section class="box high"><h3>🌿 &nbsp;Key Highlights</h3><ul>
+<li>Traditionally described in Kumari-related Ayurvedic materia medica</li><li>Leaf is the pharmacopoeial source; gel and dried latex are distinct preparations</li><li>Tikta-Madhura rasa; Guru-Snigdha guna; Sheeta virya; Katu vipaka</li><li>Inner gel contains polysaccharides such as acemannan; latex contains aloin and related hydroxyanthracene derivatives</li><li>Used in Kumaryasava and other Kumari-based formulations</li>
+</ul></section>
+<section class="box quick"><h3>🌺 &nbsp;Quick Facts</h3><dl>
+<dt>Sanskrit Names</dt><dd>Kumari, Ghritakumari, Grihakanya</dd><dt>Botanical Name</dt><dd><em>Aloe vera</em> (L.) Burm.f.</dd><dt>Synonym</dt><dd><em>Aloe barbadensis</em> Mill.</dd><dt>Family</dt><dd>Asphodelaceae</dd><dt>Common Name</dt><dd>Aloe / Barbados Aloe</dd><dt>Kannada Name</dt><dd>Lolesara</dd><dt>Hindi Name</dt><dd>Ghritkumari / Ghikunvar</dd><dt>Part Used</dt><dd>Leaf (gel / latex / dried leaf juice — separately prepared)</dd><dt>Plant Type</dt><dd>Perennial succulent herb</dd>
+</dl></section></div></article></section>
+<section class="topic-grid" aria-label="Kumari topics">
+<button class="topic-card" data-topic="overview"><span>◒</span><strong>Overview &amp; Identification</strong><small>Botanical identity and diagnostic characters</small></button>
+<button class="topic-card" data-topic="properties"><span>♧</span><strong>Dravyaguna Profile</strong><small>Rasa, Guna, Virya, Vipaka and Karma</small></button>
+<button class="topic-card" data-topic="phyto"><span>♟</span><strong>Phytoconstituents</strong><small>Major reported chemical constituents</small></button>
+<button class="topic-card" data-topic="uses"><span>♙</span><strong>Traditional Uses</strong><small>Classical indications and evidence context</small></button>
+<button class="topic-card" data-topic="dose"><span>♧</span><strong>Dose &amp; Administration</strong><small>Leaf gel and dried leaf juice references</small></button>
+<button class="topic-card" data-topic="references"><span>▣</span><strong>Formulations &amp; References</strong><small>Classical preparations and source notes</small></button>
+</section>
+<footer class="footer"><p><b>🌳 &nbsp;Dravyaguna Digital Botanical Garden</b><br>SRAM College &amp; Hospital<br>Karnataka, India</p><p class="foot-motto">Knowledge from Nature<br>for a Healthier Humanity</p><p class="preserve">“Let us preserve<br>the plants that preserve us.”</p></footer>
+</main>
+<div class="modal" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="close" type="button" aria-label="Close">×</button><div id="modal-body"></div></div></div>
+<script>
+(function(){
+const details={
+overview:{title:"Botanical Overview & Identification",html:"<p><em>Aloe vera</em> (L.) Burm.f. is a perennial succulent herb of the family Asphodelaceae. Older pharmacopoeial and medicinal sources frequently use the synonym <em>Aloe barbadensis</em> Mill.</p><ul><li><b>Habit:</b> Perennial, stemless or very short-stemmed succulent herb, usually spreading by basal offsets.</li><li><b>Roots:</b> Fibrous and relatively shallow.</li><li><b>Leaves:</b> Numerous basal, lanceolate, thick and fleshy leaves arranged in a rosette; green to grey-green, sometimes with pale spots, with small teeth along the margins.</li><li><b>Leaf anatomy:</b> Thick outer rind surrounds clear inner parenchymatous gel. A yellow latex layer (exudate) occurs just beneath the rind; it is not the same as inner gel.</li><li><b>Inflorescence:</b> Erect, often branched raceme on a long scape.</li><li><b>Flowers:</b> Pendulous, tubular, usually yellow to orange-yellow.</li><li><b>Fruit:</b> A dry capsule containing numerous seeds; fruiting is not always seen in cultivated plants.</li><li><b>Drug part:</b> Leaf is the source, but inner gel, latex and dried leaf juice are different preparations and must be specified separately.</li><li><b>Distribution:</b> Probably native to the Arabian Peninsula; now widely cultivated in tropical and subtropical regions, including India.</li></ul>"},
+properties:{title:"Ayurvedic Dravyaguna Profile",html:"<ul><li><b>Rasa:</b> Tikta and Madhura.</li><li><b>Guna:</b> Guru and Snigdha.</li><li><b>Virya:</b> Sheeta.</li><li><b>Vipaka:</b> Katu.</li><li><b>Karma:</b> Traditional descriptions include Bhedana, Rechana, Rasayana and uses in selected Pitta-related and digestive contexts.</li></ul><p>This is the commonly cited Kumari profile in Ayurvedic teaching references. Classical sources and pharmacopoeial descriptions may refer to different leaf preparations. State the plant part and preparation whenever discussing pharmacological properties or dose.</p>"},
+phyto:{title:"Phytoconstituents",html:"<p>The chemistry of Aloe depends strongly on which leaf fraction is collected. Inner gel and latex are not interchangeable.</p><ul><li><b>Inner-leaf gel:</b> Polysaccharides including acemannan (an acetylated mannan), glucomannans and other complex carbohydrates.</li><li><b>Latex / yellow exudate:</b> Hydroxyanthracene derivatives including aloin (barbaloin), aloe-emodin-related compounds and other anthrone/anthraquinone derivatives.</li><li><b>Other constituents:</b> Organic acids, amino acids, minerals, enzymes and low-molecular-weight phenolic compounds have been reported.</li><li><b>Whole-leaf preparations:</b> May contain both gel and latex constituents unless carefully processed; decolorization and purification affect the chemical profile.</li></ul><p>Constituent concentrations vary with cultivar, leaf age, processing and analytical method. Detection of a compound does not by itself establish clinical efficacy.</p>"},
+uses:{title:"Traditional Uses & Evidence Context",html:"<p>Kumari is described in Ayurvedic materia medica in digestive, reproductive, skin and other contexts. The preparation must be identified before interpreting a traditional use.</p><ul><li><b>External gel:</b> Traditionally used for soothing and skin-care applications.</li><li><b>Digestive formulations:</b> Kumari preparations occur in classical compound formulations; this does not make raw latex appropriate for self-treatment of constipation.</li><li><b>Stree-roga contexts:</b> Kumari is described in selected traditional gynaecological formulations; traditional descriptions are not evidence of proven fertility or menstrual benefits.</li><li><b>Rasayana:</b> A traditional descriptor in selected materia-medica sources.</li></ul><p><b>Modern evidence:</b> Topical aloe gel has been studied for burns and skin conditions, but evidence varies by indication and product. Evidence for oral aloe preparations is limited and must not be generalised from topical gel studies.</p><p class='note'><b>Safety:</b> Oral aloe latex and non-decolorized whole-leaf extracts can cause abdominal cramps, diarrhoea, electrolyte disturbances and potentially serious toxicity; acute hepatitis has also been reported with oral leaf extracts. Oral use may be unsafe during pregnancy and breastfeeding. Aloe latex may interact with digoxin and medicines affecting glucose or blood clotting. Do not ingest raw latex or use oral whole-leaf products without qualified medical advice.</p>"},
+dose:{title:"Dose & Administration",html:"<p>Kumari products are not dose-equivalent. The following distinctions are essential:</p><ul><li><b>Inner-leaf gel:</b> Used mainly in topical preparations; product quality and intended route must be checked.</li><li><b>Latex:</b> A stimulant-laxative fraction containing hydroxyanthracene derivatives; it carries significant safety risks and should not be recommended for unsupervised use.</li><li><b>Dried leaf juice:</b> A distinct pharmacopoeial drug form. Do not infer its dose from fresh gel, raw leaf or commercial drinks.</li></ul><p class='note'><b>Educational limitation:</b> This page does not provide a self-medication dose. Use the exact API/AFI edition and preparation monograph for an academic dose citation. Avoid oral latex and whole-leaf preparations, particularly in pregnancy, breastfeeding, children, kidney or liver disease, or when taking interacting medicines.</p>"},
+references:{title:"Formulations & Pharmacopoeial References",html:"<p><b>Classical and commonly cited Kumari preparations:</b></p><ul><li><b>Kumaryasava / Kumari Asava:</b> A fermented formulation described in Ayurvedic formularies; composition and preparation must be checked against the specific AFI edition.</li><li><b>Kumari Kalpa:</b> The name is used for different preparations in secondary literature; verify exact authoritative formula before listing it as a classical formulation.</li><li><b>Kumari Taila:</b> A topical formulation name used in practice; confirm the exact source text and composition before assigning a reference number.</li></ul><p><b>Botanical and safety references:</b></p><ul><li>Ayurvedic Pharmacopoeia of India — Aloe / Kumari leaf drug; Kew Medicinal Plant Names Services links the historical pharmacopoeial name <em>Aloe barbadensis</em> Mill. to accepted name <em>Aloe vera</em> (L.) Burm.f. and records dried leaf juice as a medicinal drug form.</li><li>India Flora Online / Herbarium JCB, IISc — botanical identity, vernacular names and field characters.</li><li>Medicinal Plant Names Services, Royal Botanic Gardens, Kew — medicinal-name and plant-part mapping.</li><li>National Center for Complementary and Integrative Health (NCCIH), Aloe Vera: Usefulness and Safety — gel, latex, whole-leaf extract and safety distinctions.</li><li>National Library of Medicine, LiverTox — reports of rare clinically apparent liver injury associated with oral aloe products.</li></ul><p>For academic citation, record the exact API/AFI edition, volume, page and drug form actually consulted. Do not transfer a dose or safety claim from inner gel to latex or whole-leaf extract.</p>"}
+};
+const modal=document.getElementById("detail-modal"),body=document.getElementById("modal-body"),close=modal.querySelector(".close");
+function openDetail(key){const item=details[key];if(!item)return;body.innerHTML='<h2 id="modal-title">'+item.title+'</h2>'+item.html;modal.hidden=false;document.body.style.overflow="hidden";close.focus()}
+function closeDetail(){modal.hidden=true;document.body.style.overflow=""}
+document.querySelectorAll(".topic-card[data-topic]").forEach(button=>button.addEventListener("click",()=>openDetail(button.dataset.topic)));
+close.addEventListener("click",closeDetail);modal.addEventListener("click",event=>{if(event.target===modal)closeDetail()});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!modal.hidden)closeDetail()});
+})();;
+</script>
+</body></html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003d2e">
+<title>Ashwagandha | Dravyaguna Digital Botanical Garden</title>
+<style>
+:root{--deep:#003d2e;--deep2:#07513d;--leaf:#2c7b3f;--cream:#fbf7eb;--paper:#fffdf7;--gold:#e4d77a;--line:#d7dec5;--ink:#102d27}
+*{box-sizing:border-box}body{margin:0;background:#ececdf;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.page{max-width:1080px;min-height:100vh;margin:auto;background:var(--cream);overflow:hidden}
+.header{height:92px;background:linear-gradient(110deg,#004633,#013c2f 58%,#00513d);border-bottom:3px solid var(--gold);display:flex;align-items:center;padding:8px 28px;color:#fff9c9}
+.identity{display:flex;align-items:center;gap:14px}.mark{width:65px;height:65px;position:relative;flex:0 0 65px}
+.mark span{position:absolute;bottom:4px;width:24px;height:48px;background:linear-gradient(130deg,#e7d66c,#6a9a31);border-radius:100% 0 100% 0;transform-origin:bottom}
+.mark span:nth-child(1){left:21px}.mark span:nth-child(2){left:10px;transform:rotate(-41deg)}.mark span:nth-child(3){left:34px;transform:rotate(40deg)}
+.mark:after{content:'';position:absolute;bottom:1px;left:4px;width:57px;height:10px;border-radius:50%;background:#4f8f2d}
+.identity h1{margin:0;font-size:21px;line-height:1.02}.identity p{margin:5px 0 0;font-size:13px}.identity small{color:#d4dc78;font-size:12px}
+.hero{display:grid;grid-template-columns:48.5% 51.5%;min-height:470px}
+.hero-image{position:relative;background:url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Withania_somnifera_1DS-II_3-7462.jpg') center/cover}
+.hero-image:after{content:'“Aśvagandhā — the root of strength and vitality”';position:absolute;left:26px;right:20px;bottom:20px;color:#fff;font:italic 22px/1.2 Georgia,serif;text-shadow:0 2px 4px #002b20}
+.id{position:absolute;right:16px;bottom:14px;padding:7px 15px;border-radius:12px;background:#dbe8b4;font-weight:bold;font-size:20px}
+.plant-info{position:relative;padding:24px 27px 20px;background:radial-gradient(#eee8d5 1px,transparent 1px) 0 0/5px 5px,var(--paper)}
+.plant-info h2{margin:0;color:#003d2e;font-size:47px;line-height:1}.sanskrit{margin:7px 0 10px;font-size:34px;font-weight:bold}
+.common{margin:0;font-size:20px}.botanical{margin:12px 0 17px;font-size:24px}
+.medallion{position:absolute;right:18px;top:17px;width:82px;height:82px;border-radius:48%;display:grid;place-content:center;text-align:center;background:#36791e;color:white;font-size:14px;line-height:1.05}
+.medallion:before{content:'✿';display:block;font-size:27px}
+.facts3,.properties{display:grid;gap:9px}.facts3{grid-template-columns:repeat(3,1fr)}.properties{grid-template-columns:repeat(4,1fr);margin-top:10px}
+.fact,.property{background:#fffdf9;border:1px solid #e4ddcd;border-radius:12px;box-shadow:0 1px 2px #d7d1bf55;padding:10px 7px;text-align:center;min-height:64px;font-size:13px}
+.fact b,.property b{display:block;font-size:14px}.property .badge{display:block;margin:auto auto 3px;width:27px;height:27px;border-radius:50%;padding-top:5px;color:#fff;background:#ad642e}
+.property:nth-child(2) .badge{background:#d6b759}.property:nth-child(3) .badge{background:#21a5d7}.property:nth-child(4) .badge{background:#a86d2c}
+.intro{margin-top:12px;padding:11px 13px;background:#e4f0cb;border:1px solid #d3e5b4;border-radius:12px;font-size:16px;line-height:1.35}
+.gallery{margin:8px;padding-bottom:12px;background:#f4f0e2;border-radius:0 0 12px 12px}
+.gallery-head{min-height:51px;border-radius:10px;background:linear-gradient(100deg,#0b503d,#00372b);color:#fff9c8;display:flex;align-items:center;justify-content:space-between;padding:8px 20px}
+.gallery-head h2{margin:0;font-size:24px}.gallery-head h2:before{content:'✽';margin-right:13px;color:#e3d783}
+.gallery-head p{margin:0;font:italic 17px Georgia,serif}.pictures{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:11px 10px 0}
+.pictures figure{margin:0;text-align:center;font-size:14px}.pictures img{width:100%;height:180px;border-radius:9px;display:block;object-fit:cover;border:1px solid #d6d1be}
+.pictures figcaption{padding-top:5px}.gallery-note{margin:12px 10px 0;padding:10px 12px;background:#e7efdc;border:1px solid #d5e2c7;border-radius:8px;font-size:12px;line-height:1.45;color:#395641}
+.overview-restored{padding:0 15px 14px;background:var(--cream)}
+.overview{padding-top:8px;position:relative}.overview h2{margin:0 0 11px;color:#073d31;font-size:28px}.overview h2:before{content:'◒';color:#267443;margin-right:16px}
+.overview>p{margin:0;max-width:760px;font-size:17px;line-height:1.45}
+.lists{display:grid;grid-template-columns:1.1fr .9fr;gap:11px;margin-top:17px}
+.box{border:1px solid #d5dbc8;border-radius:10px;overflow:hidden}.box h3{margin:0;padding:8px 13px;font-size:16px}
+.high h3{background:#dcebcf}.quick h3{background:#f5d7d3}.box ul{margin:8px 0;padding:0 15px 8px 40px;font-size:14px;line-height:1.45}.box li{margin:7px 0}.high li::marker{color:#208144}
+.quick dl{margin:8px 12px 12px;display:grid;grid-template-columns:135px 1fr;gap:5px;font-size:13px}
+.quick dt:before{content:'✧';color:#a44a42;margin-right:8px}.quick dd{margin:0}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding:14px 15px 19px;background:var(--cream)}
+.topic-card{min-height:100px;border:1px solid #c9d5bd;border-radius:14px;background:#f9f7ed;box-shadow:0 2px 5px #d7d1bf66;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px;color:#092c24;text-align:center;cursor:pointer;font-family:Georgia,serif}
+.topic-card span{font-size:25px;color:#267443}.topic-card strong{font-size:16px}.topic-card small{font-size:11px;color:#52645d;line-height:1.25}
+.topic-card:hover,.topic-card:focus{outline:2px solid #ddc95e;outline-offset:-2px;background:#fffdf7}
+.footer{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:78px;padding:10px 18px;background:linear-gradient(100deg,#034833,#003023);border-top:3px solid #e7d873;color:#fff5c8}
+.footer p{margin:0;font-size:12px;line-height:1.25}.footer b{font-size:14px}.foot-motto{text-align:center;font:italic 14px/1.2 Georgia,serif}.preserve{text-align:right;font:italic 14px/1.2 Georgia,serif}
+.modal[hidden]{display:none}.modal{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:12px;background:#002d23bb}
+.modal-card{position:relative;width:min(720px,calc(100vw - 24px));max-height:88vh;overflow:auto;padding:27px;background:#fffdf7;border:4px solid #e4d77a;border-radius:14px;box-shadow:0 18px 60px #001f1888}
+.modal-card h2{margin:0 45px 14px 0;color:#063e30;font-size:27px}.modal-card h3{color:#1d7240}
+.modal-card p,.modal-card li{font-size:15px;line-height:1.5}.modal-card .note{padding:12px;background:#fff2df;border-left:4px solid #b77b28;border-radius:6px}
+.close{position:absolute;right:10px;top:9px;width:35px;height:35px;border:0;border-radius:50%;background:#07503c;color:#fff;cursor:pointer;font-size:24px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-image{min-height:310px}.plant-info{padding:22px 18px}.plant-info h2{font-size:40px}.pictures{grid-template-columns:repeat(2,1fr)}.overview-restored{padding:0 12px 12px}.lists{grid-template-columns:1fr}.footer{grid-template-columns:1fr;gap:8px}.foot-motto,.preserve{text-align:left}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.header{height:76px;padding:7px 13px}.identity{gap:8px}.mark{width:48px;height:48px;flex-basis:48px;transform:scale(.65);transform-origin:center}.identity h1{font-size:16px}.identity p{font-size:10px}.identity small{font-size:9px}.hero-image{min-height:265px}.hero-image:after{font-size:18px;left:15px;right:15px}.plant-info{padding:18px 13px}.plant-info h2{font-size:32px;padding-right:65px}.sanskrit{font-size:27px}.common{font-size:16px}.botanical{font-size:19px}.medallion{width:62px;height:62px;right:9px;top:10px;font-size:11px}.medallion:before{font-size:20px}.facts3,.properties{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fact,.property{font-size:12px;min-height:58px}.fact b,.property b{font-size:13px}.intro{font-size:14px}.gallery-head p{display:none}.pictures{grid-template-columns:1fr 1fr}.pictures img{height:130px}.overview-restored{padding:0 9px 10px}.overview h2{font-size:24px}.overview>p{font-size:15px}.quick dl{grid-template-columns:115px 1fr;font-size:12px}.topic-grid{grid-template-columns:1fr;gap:8px;padding:10px}.topic-card{min-height:72px;display:grid;grid-template-columns:35px 1fr;grid-template-rows:auto auto;text-align:left;padding:9px 12px}.topic-card span{grid-row:1 / span 2;text-align:center}.topic-card strong{font-size:15px}.topic-card small{font-size:11px}.modal{padding:8px}.modal-card{max-height:calc(100dvh - 16px);padding:21px 16px}.modal-card h2{font-size:23px}.modal-card p,.modal-card li{font-size:14px}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="header"><div class="identity"><div class="mark" aria-hidden="true"><span></span><span></span><span></span></div><div><h1>Dravyaguna Digital Botanical Garden</h1><p>SRAM College &amp; Hospital · Karnataka</p><small>Knowledge from Nature for a Healthier Humanity</small></div></div></header>
+<section class="hero">
+<div class="hero-image"><div class="id">DG009</div></div>
+<div class="plant-info">
+<div class="medallion">Medicinal<br>Perennial Shrub</div>
+<h2>Ashwagandha</h2><div class="sanskrit">अश्वगन्धा</div>
+<p class="common">Indian Winter Cherry &nbsp;|&nbsp; Asgandh</p>
+<p class="botanical"><em>Withania somnifera</em> (L.) Dunal</p>
+<div class="facts3">
+<div class="fact"><b>Family</b>Solanaceae</div><div class="fact"><b>Useful Part</b>Mature dried root (Mūla)</div><div class="fact"><b>Plant Type</b>Perennial undershrub</div>
+</div>
+<div class="properties">
+<div class="property"><span class="badge">✦</span><b>Rasa</b>Tikta, Kashaya</div><div class="property"><span class="badge">✦</span><b>Guna</b>Laghu, Snigdha</div><div class="property"><span class="badge">◊</span><b>Virya</b>Ushna</div><div class="property"><span class="badge">♧</span><b>Vipaka</b>Madhura</div>
+</div>
+<div class="intro">Ashwagandha is traditionally described as Balya and Rasayana. The pharmacopoeial drug is the dried mature root; leaf preparations are not interchangeable with root and are not the classical API drug part.</div>
+</div></section>
+<section class="gallery"><div class="gallery-head"><h2>Plant Gallery</h2><p>Field characters for botanical identification</p></div>
+<div class="pictures">
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Withania_somnifera_%28ashwagandha%29%2C_fruit_%28SaatPilot%29.jpg" alt="Ashwagandha plant with red berries enclosed in enlarged papery calyces"><figcaption>Dried mature root — principal drug part</figcaption></figure>
+<figure><img src="https://indiaflora-ces.iisc.ac.in/img/line/Withania%20somnifera/Withania%20somnifera%20final.jpg" alt="Botanical illustration of Withania somnifera showing habit, flowers and fruit"><figcaption>Botanical illustration — habit and reproductive characters</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Ashwagandha_Roots.jpg" alt="Dried mature Ashwagandha roots"><figcaption>Dried roots used as the pharmacopoeial drug</figcaption></figure>
+</div>
+<div class="gallery-note"><b>Garden documentation:</b> Image credits: Steffen Bauer / SaatPilot (CC BY 4.0) for fruiting shoot; India Flora Online / Herbarium JCB, IISc for botanical line illustration; Piyush Kothari (CC BY-SA 4.0) for dried roots. Source and license details are linked through Wikimedia Commons / India Flora Online. The root is the classical pharmacopoeial drug part. Do not represent leaves as the principal API drug.</div>
+</section>
+<section class="overview-restored" aria-label="Ashwagandha overview"><article class="overview">
+<h2>Overview</h2>
+<p>Ashwagandha (<em>Withania somnifera</em> (L.) Dunal) is a perennial, erect, much-branched undershrub of the family Solanaceae. Stems and young branches are commonly greyish and tomentose (covered with fine hairs). Leaves are simple, alternate, ovate to elliptic, entire or nearly entire, and often unequal in size at a node. Small greenish-yellow flowers occur in axillary clusters. The globose orange-red berry is enclosed by an enlarged, persistent, papery calyx that becomes inflated and lantern-like. The root is the principal Ayurvedic drug part.</p>
+<div class="lists">
+<section class="box high"><h3>🌿 &nbsp;Key Highlights</h3><ul>
+<li>Traditionally described as Balya and Rasayana</li><li>Dried mature root is the principal pharmacopoeial drug part</li><li>Tikta and Kashaya Rasa; Laghu and Snigdha Guna; Ushna Virya; Madhura Vipaka</li><li>Contains withanolides, sitoindosides, alkaloids and other steroidal lactones</li><li>Used in Ashvagandhadyarishta, Ashvagandhadi Churna and Ashvagandhadi Lehya</li>
+</ul></section>
+<section class="box quick"><h3>🌺 &nbsp;Quick Facts</h3><dl>
+<dt>Sanskrit Names</dt><dd>Aśvagandhā, Vājigandhā, Varāhakarṇī</dd><dt>Botanical Name</dt><dd><em>Withania somnifera</em> (L.) Dunal</dd><dt>Synonym</dt><dd><em>Physalis somnifera</em> L. (historical synonym)</dd><dt>Family</dt><dd>Solanaceae</dd><dt>Common Name</dt><dd>Indian Winter Cherry / Ashwagandha</dd><dt>Kannada Name</dt><dd>ಅಶ್ವಗಂಧ / Ashwagandha</dd><dt>Hindi Name</dt><dd>अश्वगंधा / Asgandh</dd><dt>Part Used</dt><dd>Dried mature root</dd><dt>Plant Type</dt><dd>Perennial, erect undershrub</dd>
+</dl></section></div></article></section>
+<section class="topic-grid" aria-label="Ashwagandha topics">
+<button class="topic-card" data-topic="overview"><span>◒</span><strong>Overview &amp; Identification</strong><small>Botanical identity and diagnostic characters</small></button>
+<button class="topic-card" data-topic="properties"><span>♧</span><strong>Dravyaguna Profile</strong><small>Rasa, Guna, Virya, Vipaka and Karma</small></button>
+<button class="topic-card" data-topic="phyto"><span>♟</span><strong>Phytoconstituents</strong><small>Major reported chemical constituents</small></button>
+<button class="topic-card" data-topic="uses"><span>♙</span><strong>Traditional Uses</strong><small>Classical indications and evidence context</small></button>
+<button class="topic-card" data-topic="dose"><span>♧</span><strong>Dose &amp; Administration</strong><small>Root powder and root extract references</small></button>
+<button class="topic-card" data-topic="references"><span>▣</span><strong>Formulations &amp; References</strong><small>Classical preparations and source notes</small></button>
+</section>
+<footer class="footer"><p><b>🌳 &nbsp;Dravyaguna Digital Botanical Garden</b><br>SRAM College &amp; Hospital<br>Karnataka, India</p><p class="foot-motto">Knowledge from Nature<br>for a Healthier Humanity</p><p class="preserve">“Let us preserve<br>the plants that preserve us.”</p></footer>
+</main>
+<div class="modal" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="close" type="button" aria-label="Close">×</button><div id="modal-body"></div></div></div>
+<script>
+(function(){
+const details={
+overview:{title:"Botanical Overview & Identification",html:"<p><em>Withania somnifera</em> (L.) Dunal is a perennial undershrub of the family Solanaceae. Ashwagandha is the Ayurvedic name for the root drug; the API defines the drug as dried mature roots.</p><ul><li><b>Habit:</b> Erect, much-branched perennial undershrub, commonly about 30–150 cm tall depending on habitat and cultivation.</li><li><b>Stem:</b> Branched, often greyish-green and densely covered with fine hairs (tomentose), especially on young parts.</li><li><b>Leaves:</b> Simple, alternate, ovate to elliptic or oblong, entire or nearly entire; often unequal in size at a node, with short petioles.</li><li><b>Flowers:</b> Small, greenish-yellow, usually in axillary clusters of a few flowers; corolla five-lobed.</li><li><b>Calyx:</b> Enlarges markedly after flowering and surrounds the developing fruit as a papery, inflated, lantern-like structure.</li><li><b>Fruit:</b> Globose, smooth, orange-red to scarlet berry enclosed within the persistent enlarged calyx.</li><li><b>Seeds:</b> Numerous, small, yellowish to brown, reniform or discoid.</li><li><b>Root:</b> Strong, tapering, cylindrical to slightly twisted, whitish-brown externally and pale internally; characteristic odour.</li><li><b>Drug part:</b> Dried mature root (Mūla). The Ministry of AYUSH has advised against use of Ashwagandha leaves in ASU formulations; root is the classical pharmacopoeial part.</li><li><b>Distribution:</b> Occurs in dry and semi-arid regions across parts of Africa and Eurasia; cultivated widely in India and other warm regions.</li></ul>"},
+properties:{title:"Ayurvedic Dravyaguna Profile",html:"<ul><li><b>Rasa:</b> Tikta and Kashaya.</li><li><b>Guna:</b> Laghu and Snigdha. CCRAS portal records both; some secondary teaching references also list Guru, so cite the specific source used rather than combining descriptions.</li><li><b>Virya:</b> Ushna.</li><li><b>Vipaka:</b> Madhura.</li><li><b>Karma:</b> Balya, Rasayana, Vajikarana and Vata-Kaphahara are among the classical descriptors recorded in Ayurvedic materia-medica databases.</li></ul><p><b>Source note:</b> The IMPPAT API-linked root entry records Tikta-Kashaya Rasa, Laghu Guna, Ushna Virya and Madhura Vipaka. The CCRAS Dravya portal additionally records Snigdha Guna and Kapha-Vatahara Doshakarma. These source records support the commonly taught profile; verify the exact API/Nighantu edition adopted by your institution.</p>"},
+phyto:{title:"Phytoconstituents",html:"<p>Ashwagandha root contains several groups of secondary metabolites. Chemical composition differs between root and leaf, and also varies with geography, plant age and extraction method.</p><ul><li><b>Withanolides:</b> Steroidal lactones including withaferin A, withanolide A, withanone and related compounds; the profile differs between root and leaf.</li><li><b>Withanosides / sitoindosides:</b> Glycosylated withanolides and steroidal lactone glycosides.</li><li><b>Alkaloids:</b> Withanine, anaferine, anahygrine, cuscohygrine and related alkaloids have been reported.</li><li><b>Other constituents:</b> Saponins, flavonoids, tannins, phenolic compounds, phytosterols including β-sitosterol, and carbohydrates.</li></ul><p><b>Analytical note:</b> Withanolide content is affected by plant part, extraction solvent and standardisation method. Root-only extracts should not be assumed chemically equivalent to leaf or root-leaf extracts.</p>"},
+uses:{title:"Traditional Uses & Evidence Context",html:"<p>In Ayurveda, Ashwagandha root is traditionally described as Balya, Rasayana and Vajikarana and is used in selected Vata-related, debility and reproductive-health contexts.</p><ul><li><b>Balya:</b> Traditionally described as supporting strength and physical capacity.</li><li><b>Rasayana:</b> Used in classical rejuvenative formulations.</li><li><b>Vata-related contexts:</b> Described in selected musculoskeletal and neurological materia-medica indications.</li><li><b>Vajikarana:</b> Traditionally used in reproductive and vitality-related formulations; this is not proof of treatment for infertility.</li></ul><p><b>Modern human evidence:</b> NIH ODS and NCCIH summarise small and heterogeneous clinical trials. Some standardised preparations may improve perceived stress and sleep in certain adults over short periods; evidence for anxiety and other outcomes is less certain. Results are preparation-specific and do not establish efficacy for every traditional indication.</p><p class='note'><b>Safety:</b> Avoid during pregnancy and breastfeeding. Ashwagandha is not recommended for people with thyroid or autoimmune disorders, those preparing for surgery, or people with hormone-sensitive prostate cancer. It may interact with thyroid hormone, immunosuppressants, sedatives, anticonvulsants, and medicines for diabetes or hypertension. Gastrointestinal effects and drowsiness can occur. Rare cases of clinically apparent liver injury have been reported; stop use and seek medical assessment if jaundice, dark urine, itching or unusual fatigue develops. Long-term safety is not established.</p>"},
+dose:{title:"Dose & Administration",html:"<p>The Ministry of AYUSH / CCRAS Ashwagandha Safety Dossier 2.0 (2024) cites the Ayurvedic Pharmacopoeia of India powder dose as <b>3–6 g</b> for the root drug (API Part I, Vol. VIII). This is a pharmacopoeial reference range, not a universal dose for all extracts or products.</p><ul><li><b>Drug form:</b> Dried mature root powder (Churna).</li><li><b>Extracts:</b> Do not convert the root-powder dose into an extract dose. Extracts vary by extraction ratio, solvent, standardisation and withanolide content.</li><li><b>Plant part:</b> Root-only preparations are the classical pharmacopoeial drug; leaf and root-leaf products are not equivalent.</li></ul><p class='note'><b>Important:</b> This is educational information, not personal prescribing advice. Use the exact official monograph and clinical context. Avoid use during pregnancy or breastfeeding and seek professional advice where thyroid, autoimmune, liver conditions or interacting medicines are relevant.</p>"},
+references:{title:"Formulations & Pharmacopoeial References",html:"<p><b>Formulations recorded by the CCRAS Dravya portal:</b></p><ul><li><b>Ashvagandhadyarishta:</b> AFI Part I, 1:6.</li><li><b>Ashvagandha Taila:</b> AFI Part II, 8:2.</li><li><b>Ashvagandhadi Churna:</b> AFI Part II, 7:2.</li><li><b>Ashvagandhadi Lehya:</b> AFI Part I, 3:2.</li><li><b>Balarishta:</b> AFI Part I, 1:24.</li><li><b>Maha Narayana Taila:</b> AFI Part I, 8:45.</li></ul><p><b>Pharmacopoeial and safety references:</b></p><ul><li>Ayurvedic Pharmacopoeia of India — Ashvagandha root monograph; dried mature roots are the defined drug part.</li><li>Ministry of AYUSH / CCRAS. <a href='https://ccras.nic.in/wp-content/uploads/2024/09/Revised-Ashwagandha-Booklet-9.8.2024-final.pdf' target='_blank' rel='noopener'><em>Ashwagandha Safety Dossier 2.0</em></a>, Second Edition, 2024 — botanical specifications, dose, chemistry, safety and clinical evidence.</li><li>Ministry of AYUSH <a href='https://ayush.gov.in/assets/pdf/quality_standards/advisory-on-aswagandha.pdf' target='_blank' rel='noopener'>advisory on refraining from use of Ashwagandha leaves</a> in ASU formulations.</li><li>Royal Botanic Gardens, Kew, <a href='https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821709-1/general-information' target='_blank' rel='noopener'>Plants of the World Online</a> — accepted name, family and botanical description of <em>Withania somnifera</em>.</li><li>IMPPAT <a href='https://cb.imsc.res.in/imppat/apiformulationdetails/A%C5%9Bvagandh%C4%81' target='_blank' rel='noopener'>API-linked Ashvagandhā entry</a> — root part, Rasa, Guna, Virya, Vipaka and 3–6 g powder dose record.</li><li>NIH Office of Dietary Supplements (<a href='https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional/' target='_blank' rel='noopener'>health-professional fact sheet</a>) and NCCIH (<a href='https://www.nccih.nih.gov/health/ashwagandha' target='_blank' rel='noopener'>Ashwagandha: Usefulness and Safety</a>) — human evidence, interactions and safety summaries.</li></ul><p>For academic classical citations, consult the exact Charaka, Sushruta, Ashtanga Hridaya or Bhavaprakasha Nighantu edition used by your institution. Record the edition, chapter, verse and page actually checked; do not infer unverified verse numbers.</p>"}
+};
+const modal=document.getElementById("detail-modal"),body=document.getElementById("modal-body"),close=modal.querySelector(".close");
+function openDetail(key){const item=details[key];if(!item)return;body.innerHTML='<h2 id="modal-title">'+item.title+'</h2>'+item.html;modal.hidden=false;document.body.style.overflow="hidden";close.focus()}
+function closeDetail(){modal.hidden=true;document.body.style.overflow=""}
+document.querySelectorAll(".topic-card[data-topic]").forEach(button=>button.addEventListener("click",()=>openDetail(button.dataset.topic)));
+close.addEventListener("click",closeDetail);modal.addEventListener("click",event=>{if(event.target===modal)closeDetail()});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!modal.hidden)closeDetail()});
+})();;
+</script>
+</body></html>

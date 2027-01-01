@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003d2e">
+<title>Tulsi | Dravyaguna Digital Botanical Garden</title>
+<style>
+:root{--deep:#003d2e;--deep2:#07513d;--leaf:#2c7b3f;--cream:#fbf7eb;--paper:#fffdf7;--gold:#e4d77a;--line:#d7dec5;--ink:#102d27}
+*{box-sizing:border-box}body{margin:0;background:#ececdf;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.page{max-width:1080px;min-height:100vh;margin:auto;background:var(--cream);overflow:hidden}
+.header{height:92px;background:linear-gradient(110deg,#004633,#013c2f 58%,#00513d);border-bottom:3px solid var(--gold);display:flex;align-items:center;padding:8px 28px;color:#fff9c9}
+.identity{display:flex;align-items:center;gap:14px}.mark{width:65px;height:65px;position:relative;flex:0 0 65px}
+.mark span{position:absolute;bottom:4px;width:24px;height:48px;background:linear-gradient(130deg,#e7d66c,#6a9a31);border-radius:100% 0 100% 0;transform-origin:bottom}
+.mark span:nth-child(1){left:21px}.mark span:nth-child(2){left:10px;transform:rotate(-41deg)}.mark span:nth-child(3){left:34px;transform:rotate(40deg)}
+.mark:after{content:'';position:absolute;bottom:1px;left:4px;width:57px;height:10px;border-radius:50%;background:#4f8f2d}
+.identity h1{margin:0;font-size:21px;line-height:1.02}.identity p{margin:5px 0 0;font-size:13px}.identity small{color:#d4dc78;font-size:12px}
+.hero{display:grid;grid-template-columns:48.5% 51.5%;min-height:470px}
+.hero-image{position:relative;background:url('https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocimum_tenuiflorum_%28holy_basil%2C_tulsi%29%2C_flowering_plants_%28SaatPilot%29.jpg') center/cover}
+.hero-image:after{content:'“Tulasi — the aromatic sacred herb of Ayurveda”';position:absolute;left:26px;right:20px;bottom:20px;color:#fff;font:italic 22px/1.2 Georgia,serif;text-shadow:0 2px 4px #002b20}
+.id{position:absolute;right:16px;bottom:14px;padding:7px 15px;border-radius:12px;background:#dbe8b4;font-weight:bold;font-size:20px}
+.plant-info{position:relative;padding:24px 27px 20px;background:radial-gradient(#eee8d5 1px,transparent 1px) 0 0/5px 5px,var(--paper)}
+.plant-info h2{margin:0;color:#003d2e;font-size:47px;line-height:1}.sanskrit{margin:7px 0 10px;font-size:34px;font-weight:bold}
+.common{margin:0;font-size:20px}.botanical{margin:12px 0 17px;font-size:24px}
+.medallion{position:absolute;right:18px;top:17px;width:82px;height:82px;border-radius:48%;display:grid;place-content:center;text-align:center;background:#36791e;color:white;font-size:14px;line-height:1.05}
+.medallion:before{content:'✿';display:block;font-size:27px}
+.facts3,.properties{display:grid;gap:9px}.facts3{grid-template-columns:repeat(3,1fr)}.properties{grid-template-columns:repeat(4,1fr);margin-top:10px}
+.fact,.property{background:#fffdf9;border:1px solid #e4ddcd;border-radius:12px;box-shadow:0 1px 2px #d7d1bf55;padding:10px 7px;text-align:center;min-height:64px;font-size:13px}
+.fact b,.property b{display:block;font-size:14px}.property .badge{display:block;margin:auto auto 3px;width:27px;height:27px;border-radius:50%;padding-top:5px;color:#fff;background:#ad642e}
+.property:nth-child(2) .badge{background:#d6b759}.property:nth-child(3) .badge{background:#21a5d7}.property:nth-child(4) .badge{background:#a86d2c}
+.intro{margin-top:12px;padding:11px 13px;background:#e4f0cb;border:1px solid #d3e5b4;border-radius:12px;font-size:16px;line-height:1.35}
+.gallery{margin:8px;padding-bottom:12px;background:#f4f0e2;border-radius:0 0 12px 12px}
+.gallery-head{min-height:51px;border-radius:10px;background:linear-gradient(100deg,#0b503d,#00372b);color:#fff9c8;display:flex;align-items:center;justify-content:space-between;padding:8px 20px}
+.gallery-head h2{margin:0;font-size:24px}.gallery-head h2:before{content:'✽';margin-right:13px;color:#e3d783}
+.gallery-head p{margin:0;font:italic 17px Georgia,serif}.pictures{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:11px 10px 0}
+.pictures figure{margin:0;text-align:center;font-size:14px}.pictures img{width:100%;height:180px;border-radius:9px;display:block;object-fit:cover;border:1px solid #d6d1be}
+.pictures figcaption{padding-top:5px}.gallery-note{margin:12px 10px 0;padding:10px 12px;background:#e7efdc;border:1px solid #d5e2c7;border-radius:8px;font-size:12px;line-height:1.45;color:#395641}
+.overview-restored{padding:0 15px 14px;background:var(--cream)}
+.overview{padding-top:8px;position:relative}.overview h2{margin:0 0 11px;color:#073d31;font-size:28px}.overview h2:before{content:'◒';color:#267443;margin-right:16px}
+.overview>p{margin:0;max-width:760px;font-size:17px;line-height:1.45}
+.lists{display:grid;grid-template-columns:1.1fr .9fr;gap:11px;margin-top:17px}
+.box{border:1px solid #d5dbc8;border-radius:10px;overflow:hidden}.box h3{margin:0;padding:8px 13px;font-size:16px}
+.high h3{background:#dcebcf}.quick h3{background:#f5d7d3}.box ul{margin:8px 0;padding:0 15px 8px 40px;font-size:14px;line-height:1.45}.box li{margin:7px 0}.high li::marker{color:#208144}
+.quick dl{margin:8px 12px 12px;display:grid;grid-template-columns:135px 1fr;gap:5px;font-size:13px}
+.quick dt:before{content:'✧';color:#a44a42;margin-right:8px}.quick dd{margin:0}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding:14px 15px 19px;background:var(--cream)}
+.topic-card{min-height:100px;border:1px solid #c9d5bd;border-radius:14px;background:#f9f7ed;box-shadow:0 2px 5px #d7d1bf66;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px;color:#092c24;text-align:center;cursor:pointer;font-family:Georgia,serif}
+.topic-card span{font-size:25px;color:#267443}.topic-card strong{font-size:16px}.topic-card small{font-size:11px;color:#52645d;line-height:1.25}
+.topic-card:hover,.topic-card:focus{outline:2px solid #ddc95e;outline-offset:-2px;background:#fffdf7}
+.footer{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:78px;padding:10px 18px;background:linear-gradient(100deg,#034833,#003023);border-top:3px solid #e7d873;color:#fff5c8}
+.footer p{margin:0;font-size:12px;line-height:1.25}.footer b{font-size:14px}.foot-motto{text-align:center;font:italic 14px/1.2 Georgia,serif}.preserve{text-align:right;font:italic 14px/1.2 Georgia,serif}
+.modal[hidden]{display:none}.modal{position:fixed;z-index:9999;inset:0;display:grid;place-items:center;padding:12px;background:#002d23bb}
+.modal-card{position:relative;width:min(720px,calc(100vw - 24px));max-height:88vh;overflow:auto;padding:27px;background:#fffdf7;border:4px solid #e4d77a;border-radius:14px;box-shadow:0 18px 60px #001f1888}
+.modal-card h2{margin:0 45px 14px 0;color:#063e30;font-size:27px}.modal-card h3{color:#1d7240}
+.modal-card p,.modal-card li{font-size:15px;line-height:1.5}.modal-card .note{padding:12px;background:#fff2df;border-left:4px solid #b77b28;border-radius:6px}
+.close{position:absolute;right:10px;top:9px;width:35px;height:35px;border:0;border-radius:50%;background:#07503c;color:#fff;cursor:pointer;font-size:24px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-image{min-height:310px}.plant-info{padding:22px 18px}.plant-info h2{font-size:40px}.pictures{grid-template-columns:repeat(2,1fr)}.overview-restored{padding:0 12px 12px}.lists{grid-template-columns:1fr}.footer{grid-template-columns:1fr;gap:8px}.foot-motto,.preserve{text-align:left}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.header{height:76px;padding:7px 13px}.identity{gap:8px}.mark{width:48px;height:48px;flex-basis:48px;transform:scale(.65);transform-origin:center}.identity h1{font-size:16px}.identity p{font-size:10px}.identity small{font-size:9px}.hero-image{min-height:265px}.hero-image:after{font-size:18px;left:15px;right:15px}.plant-info{padding:18px 13px}.plant-info h2{font-size:32px;padding-right:65px}.sanskrit{font-size:27px}.common{font-size:16px}.botanical{font-size:19px}.medallion{width:62px;height:62px;right:9px;top:10px;font-size:11px}.medallion:before{font-size:20px}.facts3,.properties{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.fact,.property{font-size:12px;min-height:58px}.fact b,.property b{font-size:13px}.intro{font-size:14px}.gallery-head p{display:none}.pictures{grid-template-columns:1fr 1fr}.pictures img{height:130px}.overview-restored{padding:0 9px 10px}.overview h2{font-size:24px}.overview>p{font-size:15px}.quick dl{grid-template-columns:115px 1fr;font-size:12px}.topic-grid{grid-template-columns:1fr;gap:8px;padding:10px}.topic-card{min-height:72px;display:grid;grid-template-columns:35px 1fr;grid-template-rows:auto auto;text-align:left;padding:9px 12px}.topic-card span{grid-row:1 / span 2;text-align:center}.topic-card strong{font-size:15px}.topic-card small{font-size:11px}.modal{padding:8px}.modal-card{max-height:calc(100dvh - 16px);padding:21px 16px}.modal-card h2{font-size:23px}.modal-card p,.modal-card li{font-size:14px}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="header"><div class="identity"><div class="mark" aria-hidden="true"><span></span><span></span><span></span></div><div><h1>Dravyaguna Digital Botanical Garden</h1><p>SRAM College &amp; Hospital · Karnataka</p><small>Knowledge from Nature for a Healthier Humanity</small></div></div></header>
+<section class="hero">
+<div class="hero-image"><div class="id">DG017</div></div>
+<div class="plant-info">
+<div class="medallion">Medicinal<br>Aromatic Herb</div>
+<h2>Tulsi</h2><div class="sanskrit">तुलसी</div>
+<p class="common">Holy Basil &nbsp;|&nbsp; Sacred Basil</p>
+<p class="botanical"><em>Ocimum tenuiflorum</em> L.</p>
+<div class="facts3">
+<div class="fact"><b>Family</b>Lamiaceae</div><div class="fact"><b>Useful Part</b>Leaves (Patra) / Whole plant</div><div class="fact"><b>Plant Type</b>Aromatic perennial herb</div>
+</div>
+<div class="properties">
+<div class="property"><span class="badge">✦</span><b>Rasa</b>Katu, Tikta</div><div class="property"><span class="badge">✦</span><b>Guna</b>Laghu, Ruksha</div><div class="property"><span class="badge">◊</span><b>Virya</b>Ushna</div><div class="property"><span class="badge">♧</span><b>Vipaka</b>Katu</div>
+</div>
+<div class="intro">Tulasi is an aromatic Ayurvedic dravya traditionally used in respiratory and other contexts. The medicinal plant is <em>Ocimum tenuiflorum</em> L. (syn. <em>O. sanctum</em> L.), family Lamiaceae.</div>
+</div></section>
+<section class="gallery"><div class="gallery-head"><h2>Plant Gallery</h2><p>Field characters for botanical identification</p></div>
+<div class="pictures">
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocimum_tenuiflorum_%28holy_basil%2C_tulsi%29%2C_flowering_plants_%28SaatPilot%29.jpg" alt="Tulsi plant with flowers and aromatic foliage"><figcaption>Flowering plant — diagnostic habit</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Tulsi_leaves.jpg" alt="Tulsi leaves and flower spikes"><figcaption>Leaves and flower spikes</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/%28Ocimum_tenuiflorum%29_Tulasi_foliage_01.jpg" alt="Tulsi plant habit and flowering spikes"><figcaption>Whole plant — habit and inflorescence</figcaption></figure>
+</div>
+<div class="gallery-note"><b>Garden documentation:</b> Image credits: Steffen Bauer / SaatPilot (CC BY 4.0); Snjsharma (CC BY-SA 4.0); and Adityamadhav83 (CC BY-SA 3.0), via Wikimedia Commons. Replace reference images with verified photographs of your institution's Tulsi specimen when available.</div>
+</section>
+<section class="overview-restored" aria-label="Tulsi overview"><article class="overview">
+<h2>Overview</h2>
+<p>Tulsi (<em>Ocimum tenuiflorum</em> L.; synonym <em>Ocimum sanctum</em> L.) is an aromatic, much-branched perennial herb or subshrub of the family Lamiaceae. Stems are erect, often somewhat woody at the base and softly hairy. Opposite, petiolate, ovate to elliptic leaves are aromatic and gland-dotted. Small white to pinkish flowers occur in whorls on terminal and axillary racemose spikes. The fruit separates into four small nutlets. Leaves and whole plant are used in different materia-medica and pharmacopoeial contexts.</p>
+<div class="lists">
+<section class="box high"><h3>🌿 &nbsp;Key Highlights</h3><ul>
+<li>Aromatic herb traditionally used in Kasa and Shwasa contexts</li><li>Leaf and whole-plant drug entries are separately documented</li><li>Katu-Tikta rasa; Laghu-Ruksha guna; Ushna virya</li><li>Contains volatile oil constituents including eugenol; chemotypes vary</li><li>Used in traditional preparations including Tulasi Swarasa and Tulasī-based formulations</li>
+</ul></section>
+<section class="box quick"><h3>🌺 &nbsp;Quick Facts</h3><dl>
+<dt>Sanskrit Names</dt><dd>Tulasi, Surasa, Vrinda, Vishnupriya</dd><dt>Botanical Name</dt><dd><em>Ocimum tenuiflorum</em> L.</dd><dt>Synonym</dt><dd><em>Ocimum sanctum</em> L.</dd><dt>Family</dt><dd>Lamiaceae</dd><dt>Common Name</dt><dd>Holy Basil / Sacred Basil</dd><dt>Kannada Name</dt><dd>Tulasi</dd><dt>Hindi Name</dt><dd>Tulsi</dd><dt>Part Used</dt><dd>Leaf / whole plant (source-specific)</dd><dt>Plant Type</dt><dd>Aromatic perennial herb / subshrub</dd>
+</dl></section></div></article></section>
+<section class="topic-grid" aria-label="Tulsi topics">
+<button class="topic-card" data-topic="overview"><span>◒</span><strong>Overview &amp; Identification</strong><small>Botanical identity and diagnostic characters</small></button>
+<button class="topic-card" data-topic="properties"><span>♧</span><strong>Dravyaguna Profile</strong><small>Rasa, Guna, Virya, Vipaka and Karma</small></button>
+<button class="topic-card" data-topic="phyto"><span>♟</span><strong>Phytoconstituents</strong><small>Major reported chemical constituents</small></button>
+<button class="topic-card" data-topic="uses"><span>♙</span><strong>Traditional Uses</strong><small>Classical indications and evidence context</small></button>
+<button class="topic-card" data-topic="dose"><span>♧</span><strong>Dose &amp; Administration</strong><small>Leaf juice and powder references</small></button>
+<button class="topic-card" data-topic="references"><span>▣</span><strong>Formulations &amp; References</strong><small>Classical preparations and source notes</small></button>
+</section>
+<footer class="footer"><p><b>🌳 &nbsp;Dravyaguna Digital Botanical Garden</b><br>SRAM College &amp; Hospital<br>Karnataka, India</p><p class="foot-motto">Knowledge from Nature<br>for a Healthier Humanity</p><p class="preserve">“Let us preserve<br>the plants that preserve us.”</p></footer>
+</main>
+<div class="modal" id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="close" type="button" aria-label="Close">×</button><div id="modal-body"></div></div></div>
+<script>
+(function(){
+const details={
+overview:{title:"Botanical Overview & Identification",html:"<p><em>Ocimum tenuiflorum</em> L. (syn. <em>O. sanctum</em> L.) is an aromatic perennial herb or subshrub in the family Lamiaceae.</p><ul><li><b>Habit:</b> Erect, much-branched, aromatic herb, often 30–100 cm tall; stems may be purplish and become woody near the base.</li><li><b>Stem:</b> Usually quadrangular, softly hairy and gland-dotted.</li><li><b>Leaves:</b> Opposite, simple, petiolate, ovate to elliptic, aromatic, pubescent and gland-dotted; margins entire to shallowly serrate.</li><li><b>Inflorescence:</b> Terminal and axillary racemes with flowers arranged in compact whorls (verticillasters).</li><li><b>Flowers:</b> Small, white to pinkish or purplish, bilabiate; floral colour can vary among forms.</li><li><b>Fruit:</b> Splits into four small, brown, ovoid nutlets; nutlets may produce mucilage when wet.</li><li><b>Drug part:</b> Pharmacopoeial leaf and whole-plant entries are distinct. The API-linked seed entry is also separately recorded; do not treat these plant parts as interchangeable.</li><li><b>Distribution:</b> Native to tropical and subtropical Asia, including India; widely cultivated.</li></ul>"},
+properties:{title:"Ayurvedic Dravyaguna Profile",html:"<ul><li><b>Rasa:</b> Katu and Tikta are commonly recorded; some source records also include Kashaya.</li><li><b>Guna:</b> Laghu and Ruksha are commonly taught; API-linked seed records also list Tikshna.</li><li><b>Virya:</b> Ushna.</li><li><b>Vipaka:</b> Katu is commonly given in teaching references; verify the exact nighantu/API entry and plant part before citing.</li><li><b>Karma:</b> Traditional descriptions include Kaphavatahara, Deepana, Krimighna, Kasa-Shwasahara and Swedajanana in selected materia-medica sources.</li></ul><p>There are source and plant-part differences in published records. The summary is a teaching overview, not a substitute for the exact API or Nighantu edition adopted by the institution. The CCRAS Dravya portal entry is under the synonym <em>Ocimum sanctum</em>.</p>"},
+phyto:{title:"Phytoconstituents",html:"<p>Tulsi contains volatile-oil constituents and non-volatile phenolic compounds. Their proportions vary considerably by chemotype, plant part, location and processing.</p><ul><li><b>Volatile oil:</b> Eugenol, methyl eugenol, β-caryophyllene, 1,8-cineole and other terpenoids have been reported; not every chemotype contains the same profile.</li><li><b>Phenolic acids:</b> Rosmarinic acid and caffeic-acid derivatives.</li><li><b>Triterpenoids:</b> Ursolic acid and related compounds.</li><li><b>Flavonoids:</b> Orientin, vicenin and other flavonoids reported in selected extracts.</li></ul><p>Analytical detection does not prove clinical efficacy. Essential oil, leaf powder, fresh leaf and whole-plant preparations have different compositions.</p>"},
+uses:{title:"Traditional Uses & Evidence Context",html:"<p>Tulsi is traditionally described in respiratory, digestive, fever-related and skin-related contexts in Ayurvedic materia medica.</p><ul><li><b>Kasa and Shwasa:</b> Traditional use in cough and breathing-related complaints.</li><li><b>Jwara:</b> Mentioned in fever-related contexts.</li><li><b>Aruchi and Agnimandya:</b> Traditional digestive indications in selected references.</li><li><b>Kandu and skin conditions:</b> Described in traditional external and internal-use contexts.</li><li><b>Krimighna:</b> A classical action descriptor; it should not be interpreted as a stand-alone treatment for parasitic infection.</li></ul><p><b>Modern evidence:</b> Laboratory and early clinical studies have explored antimicrobial, inflammatory, metabolic and stress-related outcomes. Current clinical evidence is limited and heterogeneous; Tulsi cannot be presented as a proven cure or substitute for standard treatment.</p><p class='note'><b>Safety:</b> Human safety data for medicinal-dose use are incomplete. Avoid medicinal supplements during pregnancy and breastfeeding unless specifically advised by a qualified clinician. Use caution with glucose-lowering or anticoagulant/antiplatelet medicines and before surgery; discuss regular medicinal use with the treating clinician. Culinary use is not equivalent to concentrated extracts or essential oil.</p>"},
+dose:{title:"Dose & Administration",html:"<p>Published references list different quantities according to plant part and preparation:</p><ul><li><b>Leaf powder:</b> CCRAS Dravya portal lists 1–3 g as a reference range.</li><li><b>Fresh leaf juice (Svarasa):</b> CCRAS Dravya portal lists 5–10 ml.</li><li><b>Seed:</b> API-linked IMPPAT records list 1–2 g powder; this is a seed dose, not a leaf dose.</li><li><b>Leaf:</b> FSSAI nutraceutical compendium lists 2–5 g; this is a separate regulatory reference and should not be conflated with an API prescription.</li></ul><p class='note'><b>Important:</b> These are source-specific reference values, not personal prescribing instructions. Confirm the exact plant part, preparation, applicable pharmacopoeia, clinical context and interactions with a qualified practitioner. Never use essential oil internally based on this page.</p>"},
+references:{title:"Formulations & Pharmacopoeial References",html:"<p><b>Classical and documented preparations:</b></p><ul><li><b>Tulasi Swarasa:</b> Fresh leaf juice described in Ayurvedic practice; use the specific text/formulary edition for a formal citation.</li><li><b>Tulasī-based formulations:</b> Tulasi is listed as an ingredient in several classical formulations; the ingredient amount may be very small in compound products.</li><li><b>Classical formulation examples:</b> Vilvādigulikā, Mānasamitra Vataka, Nastapuspāntaka Rasa and Tribhuvanakirti Rasa are discussed in a published posological review; verify each recipe against its cited primary text before teaching its composition.</li></ul><p><b>References:</b></p><ul><li>CCRAS Dravya portal — <em>Ocimum sanctum</em> (Tulasi): dose references and classical therapeutic verses.</li><li>Ayurvedic Pharmacopoeia of India, Part I, Vol. IV, p. 128 — seed entry, as indexed by CCRAS.</li><li>PCIM&amp;H / Siddha Pharmacopoeia of India, Part I, Vol. IV (2026): Tuḷaci Ilai (leaf) and Tuḷaci Camūlam (whole plant) monographs. These are Siddha pharmacopoeial entries, not Ayurvedic API entries.</li><li>FSSAI Compendium of Regulations (2021), nutraceutical botanical schedule — <em>Ocimum sanctum</em> leaf and seed entries.</li><li>Kew Plants of the World Online — accepted name <em>Ocimum tenuiflorum</em> L.; synonym <em>O. sanctum</em> L.</li></ul><p>For academic citation, record the exact edition, page, chapter and verse actually checked. Do not assign unverified formulation numbers or assume that seed, leaf and whole-plant monographs are interchangeable.</p>"}
+};
+const modal=document.getElementById("detail-modal"),body=document.getElementById("modal-body"),close=modal.querySelector(".close");
+function openDetail(key){const item=details[key];if(!item)return;body.innerHTML='<h2 id="modal-title">'+item.title+'</h2>'+item.html;modal.hidden=false;document.body.style.overflow="hidden";close.focus()}
+function closeDetail(){modal.hidden=true;document.body.style.overflow=""}
+document.querySelectorAll(".topic-card[data-topic]").forEach(button=>button.addEventListener("click",()=>openDetail(button.dataset.topic)));
+close.addEventListener("click",closeDetail);modal.addEventListener("click",event=>{if(event.target===modal)closeDetail()});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!modal.hidden)closeDetail()});
+})();;
+</script>
+</body></html>
